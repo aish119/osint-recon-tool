@@ -52,3 +52,4 @@ query publicly available data and should only be used on systems you own
 or have explicit permission to investigate. The author is not responsible
 for any misuse of this tool. Always ensure you are complying with the laws
 and regulations in your jurisdiction before conducting any reconnaissance.
+Built by Aishwarya Lalithkumar | Python | Cybersecurity
